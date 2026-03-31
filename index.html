@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Shopify Store - High-Converting Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="#">PremiumStore</a></h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" id="cartIcon">
+                <span>🛒 <span id="cartCount">0</span></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Welcome to Your High-Converting Shopify Store</h2>
+            <p>Modern design • Fast loading • Mobile responsive • Ready to sell!</p>
+            <button class="cta-btn" onclick="scrollToProducts()">Shop Now 💸</button>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Winning Products</h2>
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <section class="upsell">
+        <div class="container">
+            <h3>Frequently Bought Together</h3>
+            <div class="upsell-grid" id="upsellGrid">
+                <!-- Upsells via JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Why Choose Us?</h2>
+            <ul>
+                <li>✔ Clean and modern design</li>
+                <li>✔ Fast delivery</li>
+                <li>✔ 100% client satisfaction</li>
+                <li>✔ Payment gateway ready</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <p>&amp;copy; 2026 PremiumStore. Built with Shopify. Let's build your online business! 💬</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCart()">&amp;times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <div class="total">Total: $<span id="cartTotal">0</span></div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
